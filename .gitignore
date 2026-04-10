@@ -1,0 +1,17 @@
+# Virtual environment
+myenv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Large dataset / images
+IMGS/
+
+# Ignore notebooks if needed
+RealvsFake_face_img_Classifier.ipynb
+RvFIC.ipynb

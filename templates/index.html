@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Real vs Fake Image Detector</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🔍 Real vs Fake Image Detector</h1>
+
+    <p class="subtitle">Upload an image and let AI detect if it's Real or Fake</p>
+
+    <form action="/predict-ui" method="post" enctype="multipart/form-data">
+
+        <div class="upload-box">
+            <input type="file" name="file" required>
+        </div>
+        
+        <button type="submit">Predict Image</button>
+
+    </form>
+    <div>
+            <p style="color: red; font-size: 60%;">
+                Note: This model has been trained on a dataset of approximately 5400 human face images. 
+                It is designed to classify real vs. fake human faces and may not produce reliable results for images that do not contain human faces. 
+                For optimal performance, please upload clear images containing human faces.
+            </p>
+    </div>
+
+    {% if result %}
+    <div class="result">
+        <h2>Prediction: {{ result }}</h2>
+    </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
